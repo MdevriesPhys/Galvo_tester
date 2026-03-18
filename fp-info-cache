@@ -1,4 +1,4 @@
-26804225338588298
+26805999187642344
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -93369,6 +93369,13 @@ Potentiometer_THT
 Potentiometer_Bourns_3386X_Horizontal
 Potentiometer, horizontal, Bourns 3386X, https://www.bourns.com/pdfs/3386.pdf
 Potentiometer horizontal Bourns 3386X
+0
+3
+3
+Potentiometer_THT
+Potentiometer_Bourns_3590S-2-103L
+
+
 0
 3
 3
